@@ -2,9 +2,11 @@
 	"@metadata": {
 		"authors": [
 			"Jeeputer",
+			"LProfo",
 			"Mohammad ebz"
 		]
 	},
 	"quizgame-edit": "ویرایش",
+	"quizgame-js-reloading": "درحال بازبارگذاری...",
 	"quizgame-prev": "قبلی"
 }
