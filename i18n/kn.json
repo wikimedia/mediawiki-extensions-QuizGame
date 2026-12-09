@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
 	"quizgame-edit": "ಸಂಪಾದಿಸಿ",
@@ -26,5 +27,6 @@
 	"quizgame-js-points": "{{PLURAL:$1|೧ ಅಂಕ|$1 ಅಂಕಗಳು}}",
 	"quizgame-js-seconds": "ಸೆಕೆಂಡುಗಳು",
 	"quizgame-lightbox-correct-points": "ನೀವು $1 ಅಂಕಗಳನ್ನು ಪಡೆದಿದ್ದೀರಿ",
-	"quizgame-popular": "ಜನಪ್ರಿಯ"
+	"quizgame-popular": "ಜನಪ್ರಿಯ",
+	"quizgame-time-minutes": "{{PLURAL:$1|ಒಂದು ನಿಮಿಷದ|$1 ನಿಮಿಷಗಳ}}"
 }
